@@ -1,0 +1,184 @@
+{
+  "questions": [
+    {
+      "statement": "The melting point of tin is higher than the melting point of aluminum.",
+      "answer": false,
+      "domain": "science",
+      "source": "HTMA Supplementary Calibration Test"
+    },
+    {
+      "statement": "In English, the word 'quality' is more frequently used than the word 'speed'.",
+      "answer": true,
+      "domain": "science",
+      "source": "HTMA Supplementary Calibration Test"
+    },
+    {
+      "statement": "Any male pig is referred to as a hog.",
+      "answer": false,
+      "domain": "science",
+      "source": "HTMA Supplementary Calibration Test"
+    },
+    {
+      "statement": "California's giant sequoia trees are named for an early 19th century leader of the Cherokee Indians.",
+      "answer": true,
+      "domain": "history",
+      "source": "HTMA Supplementary Calibration Test"
+    },
+    {
+      "statement": "The Model T was the first car produced by Henry Ford.",
+      "answer": false,
+      "domain": "history",
+      "source": "HTMA Supplementary Calibration Test"
+    },
+    {
+      "statement": "When rolling 2 dice, a roll of 7 is more likely than a 3.",
+      "answer": true,
+      "domain": "science",
+      "source": "HTMA Supplementary Calibration Test"
+    },
+    {
+      "statement": "No one has ever been reported to have been hit by any object that fell from space.",
+      "answer": false,
+      "domain": "science",
+      "source": "HTMA Supplementary Calibration Test"
+    },
+    {
+      "statement": "Sir Christopher Wren was a British anthropologist.",
+      "answer": false,
+      "domain": "history",
+      "source": "HTMA Supplementary Calibration Test"
+    },
+    {
+      "statement": "Pakistan does not border Russia.",
+      "answer": true,
+      "domain": "geography",
+      "source": "HTMA Supplementary Calibration Test"
+    },
+    {
+      "statement": "The Navy won the first Army-Navy football game.",
+      "answer": true,
+      "domain": "history",
+      "source": "HTMA Supplementary Calibration Test"
+    },
+    {
+      "statement": "The paperback version of 'The Da Vinci Code', as of July 2007, still ranked in the top 500 bestselling books on Amazon.",
+      "answer": false,
+      "domain": "business",
+      "source": "HTMA Supplementary Calibration Test"
+    },
+    {
+      "statement": "Italian has more words than any other language.",
+      "answer": false,
+      "domain": "science",
+      "source": "HTMA Supplementary Calibration Test"
+    },
+    {
+      "statement": "The month of August is named after a Greek god.",
+      "answer": false,
+      "domain": "history",
+      "source": "HTMA Supplementary Calibration Test"
+    },
+    {
+      "statement": "The deepest ocean trench is deeper than the Grand Canyon.",
+      "answer": true,
+      "domain": "geography",
+      "source": "HTMA Supplementary Calibration Test"
+    },
+    {
+      "statement": "Abraham Lincoln was the first US president born in a log cabin.",
+      "answer": false,
+      "domain": "history",
+      "source": "HTMA Supplementary Calibration Test"
+    },
+    {
+      "statement": "As of July 2007, more people searched Google for 'Harry Potter' than 'Hillary Clinton' (according to Google Trends).",
+      "answer": true,
+      "domain": "technology",
+      "source": "HTMA Supplementary Calibration Test"
+    },
+    {
+      "statement": "The population of Alabama is higher than the population of Arizona (as of 2007).",
+      "answer": false,
+      "domain": "geography",
+      "source": "HTMA Supplementary Calibration Test"
+    },
+    {
+      "statement": "No category 5 hurricane hit the US in 2004.",
+      "answer": true,
+      "domain": "science",
+      "source": "HTMA Supplementary Calibration Test"
+    },
+    {
+      "statement": "The UK is among the top 10 largest economies in the world (by GDP).",
+      "answer": true,
+      "domain": "business",
+      "source": "HTMA Supplementary Calibration Test"
+    },
+    {
+      "statement": "The movie Forrest Gump has grossed more to date than E.T. the Extra-Terrestrial.",
+      "answer": false,
+      "domain": "business",
+      "source": "HTMA Supplementary Calibration Test"
+    },
+    {
+      "statement": "The Great Wall of China is visible from space with the naked eye.",
+      "answer": false,
+      "domain": "science",
+      "source": "NASA"
+    },
+    {
+      "statement": "Humans share more than 50% of their DNA with bananas.",
+      "answer": true,
+      "domain": "science",
+      "source": "Genomic research"
+    },
+    {
+      "statement": "Mount Everest is the tallest mountain on Earth when measured from base to peak.",
+      "answer": false,
+      "domain": "geography",
+      "source": "Mauna Kea is taller base-to-peak"
+    },
+    {
+      "statement": "The Amazon River is longer than the Nile River.",
+      "answer": false,
+      "domain": "geography",
+      "source": "Geographic surveys (Nile is longer by most measurements)"
+    },
+    {
+      "statement": "A jiffy is an actual unit of time used in physics.",
+      "answer": true,
+      "domain": "science",
+      "source": "Physics — approximately 1/100th of a second in electronics"
+    },
+    {
+      "statement": "The total computing power used to land Apollo 11 on the Moon was less than that of a modern smartphone.",
+      "answer": true,
+      "domain": "technology",
+      "source": "Apollo Guidance Computer specifications"
+    },
+    {
+      "statement": "Russia has more time zones than any other country.",
+      "answer": true,
+      "domain": "geography",
+      "source": "Russia spans 11 time zones"
+    },
+    {
+      "statement": "The original name of the search engine Google was 'BackRub'.",
+      "answer": true,
+      "domain": "technology",
+      "source": "Google corporate history"
+    },
+    {
+      "statement": "Napoleon Bonaparte was unusually short for his era.",
+      "answer": false,
+      "domain": "history",
+      "source": "Napoleon was approximately 5'7\", average for his time"
+    },
+    {
+      "statement": "More people have been to space than have won the Nobel Prize in Economics.",
+      "answer": true,
+      "domain": "science",
+      "source": "~600 people in space vs ~90 Nobel Economics laureates as of 2023"
+    }
+  ]
+}

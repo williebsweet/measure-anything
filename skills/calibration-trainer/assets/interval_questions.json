@@ -1,0 +1,304 @@
+{
+  "questions": [
+    {
+      "question": "What percentage of bronze is typically made of copper?",
+      "answer": 92,
+      "domain": "science",
+      "source": "HTMA Supplementary Calibration Test"
+    },
+    {
+      "question": "How many countries have at least one McDonald's (as of 2006)?",
+      "answer": 120,
+      "domain": "business",
+      "source": "HTMA Supplementary Calibration Test"
+    },
+    {
+      "question": "How many employees did eBay have in the first quarter of 2006?",
+      "answer": 11600,
+      "domain": "business",
+      "source": "HTMA Supplementary Calibration Test"
+    },
+    {
+      "question": "What was the population of Miami (within city limits, not metropolitan area) in 1990?",
+      "answer": 358500,
+      "domain": "geography",
+      "source": "HTMA Supplementary Calibration Test"
+    },
+    {
+      "question": "How many casualties did the French suffer in the Battle of Waterloo?",
+      "answer": 37000,
+      "domain": "history",
+      "source": "HTMA Supplementary Calibration Test"
+    },
+    {
+      "question": "What is the range in miles of a Minuteman Missile?",
+      "answer": 5000,
+      "domain": "technology",
+      "source": "HTMA Supplementary Calibration Test"
+    },
+    {
+      "question": "What percentage of IT jobs in the US were unfilled in 1997?",
+      "answer": 10,
+      "domain": "business",
+      "source": "HTMA Supplementary Calibration Test"
+    },
+    {
+      "question": "How long in seconds is The Supremes' song 'Stop! In the Name of Love'?",
+      "answer": 172,
+      "domain": "history",
+      "source": "HTMA Supplementary Calibration Test"
+    },
+    {
+      "question": "How many undergraduates attended Cambridge University in 1990?",
+      "answer": 10000,
+      "domain": "history",
+      "source": "HTMA Supplementary Calibration Test"
+    },
+    {
+      "question": "If you could jump 50 feet straight up into the air, how many seconds would you be airborne before you landed?",
+      "answer": 3.525,
+      "domain": "science",
+      "source": "HTMA Supplementary Calibration Test"
+    },
+    {
+      "question": "How many gallons are in a bushel (both are measures of volume)?",
+      "answer": 8,
+      "domain": "science",
+      "source": "HTMA Supplementary Calibration Test"
+    },
+    {
+      "question": "How many sovereign rulers has England had in the last thousand years (as of 2007)?",
+      "answer": 47,
+      "domain": "history",
+      "source": "HTMA Supplementary Calibration Test"
+    },
+    {
+      "question": "If the air temperature is 5 degrees below zero Fahrenheit and the wind speed is 15 mph, what is the wind-chill temperature in degrees Fahrenheit?",
+      "answer": -25,
+      "domain": "science",
+      "source": "HTMA Supplementary Calibration Test"
+    },
+    {
+      "question": "Average cost of testing in software development is what percentage of total project costs?",
+      "answer": 25,
+      "domain": "technology",
+      "source": "HTMA Supplementary Calibration Test"
+    },
+    {
+      "question": "On average, if a software development project was projected to take 17 months, how many months does it actually take?",
+      "answer": 33,
+      "domain": "technology",
+      "source": "HTMA Supplementary Calibration Test"
+    },
+    {
+      "question": "How many meters tall is the Sears Tower (now Willis Tower)?",
+      "answer": 443,
+      "domain": "geography",
+      "source": "HTMA Supplementary Calibration Test"
+    },
+    {
+      "question": "How many gold medals did Jesse Owens win at the 1936 Berlin Olympics?",
+      "answer": 4,
+      "domain": "history",
+      "source": "HTMA Supplementary Calibration Test"
+    },
+    {
+      "question": "In 2005, what was the average combined MPG for all US cars and light trucks on the road?",
+      "answer": 19.8,
+      "domain": "technology",
+      "source": "HTMA Supplementary Calibration Test"
+    },
+    {
+      "question": "How many gallons of water does the average US house use per day?",
+      "answer": 350,
+      "domain": "science",
+      "source": "HTMA Supplementary Calibration Test"
+    },
+    {
+      "question": "What was the average price in US dollars of a house sold in the United States in 2001?",
+      "answer": 179500,
+      "domain": "business",
+      "source": "HTMA Supplementary Calibration Test"
+    },
+    {
+      "question": "What is the height of the Eiffel Tower in meters (to the top)?",
+      "answer": 330,
+      "domain": "geography",
+      "source": "Official Eiffel Tower statistics"
+    },
+    {
+      "question": "What is the total length of the Great Wall of China in kilometers?",
+      "answer": 21196,
+      "domain": "geography",
+      "source": "Chinese State Administration of Cultural Heritage (2012 survey)"
+    },
+    {
+      "question": "What is the surface area of the Moon in millions of square kilometers?",
+      "answer": 37.9,
+      "domain": "science",
+      "source": "NASA"
+    },
+    {
+      "question": "What is the depth of the Mariana Trench in meters?",
+      "answer": 10994,
+      "domain": "geography",
+      "source": "NOAA"
+    },
+    {
+      "question": "How many bones are in the adult human body?",
+      "answer": 206,
+      "domain": "science",
+      "source": "Standard anatomy reference"
+    },
+    {
+      "question": "What is the diameter of Earth in kilometers?",
+      "answer": 12742,
+      "domain": "science",
+      "source": "NASA"
+    },
+    {
+      "question": "How many languages are spoken in the world (as of 2023)?",
+      "answer": 7168,
+      "domain": "geography",
+      "source": "Ethnologue (2023)"
+    },
+    {
+      "question": "What year was the first email sent?",
+      "answer": 1971,
+      "domain": "technology",
+      "source": "Ray Tomlinson / ARPANET history"
+    },
+    {
+      "question": "What is the speed of sound in air at sea level in meters per second (at 20 degrees C)?",
+      "answer": 343,
+      "domain": "science",
+      "source": "Standard physics reference"
+    },
+    {
+      "question": "How many pages are in the original US Constitution (handwritten)?",
+      "answer": 4,
+      "domain": "history",
+      "source": "National Archives"
+    },
+    {
+      "question": "What is the average distance from the Earth to the Moon in kilometers?",
+      "answer": 384400,
+      "domain": "science",
+      "source": "NASA"
+    },
+    {
+      "question": "How many US states border the Pacific Ocean?",
+      "answer": 5,
+      "domain": "geography",
+      "source": "US geography"
+    },
+    {
+      "question": "What was the total cost of the Apollo program in billions of 1973 US dollars?",
+      "answer": 25.4,
+      "domain": "history",
+      "source": "NASA historical budget data"
+    },
+    {
+      "question": "How many people visited the Louvre Museum in 2019 (in millions)?",
+      "answer": 9.6,
+      "domain": "geography",
+      "source": "Louvre Museum official statistics"
+    },
+    {
+      "question": "What is the boiling point of mercury in degrees Celsius?",
+      "answer": 357,
+      "domain": "science",
+      "source": "CRC Handbook of Chemistry and Physics"
+    },
+    {
+      "question": "How many years did the construction of the Great Pyramid of Giza take (estimated)?",
+      "answer": 20,
+      "domain": "history",
+      "source": "Herodotus / modern Egyptological estimates"
+    },
+    {
+      "question": "What was the global box office revenue of the original Star Wars film (1977) in millions of US dollars (not adjusted for inflation)?",
+      "answer": 775,
+      "domain": "business",
+      "source": "Box Office Mojo"
+    },
+    {
+      "question": "How many patents did Thomas Edison hold at the time of his death?",
+      "answer": 1093,
+      "domain": "history",
+      "source": "US Patent Office records"
+    },
+    {
+      "question": "What is the wingspan of a Boeing 747-400 in meters?",
+      "answer": 64.4,
+      "domain": "technology",
+      "source": "Boeing specifications"
+    },
+    {
+      "question": "How many islands make up the Philippines?",
+      "answer": 7641,
+      "domain": "geography",
+      "source": "Philippine government (NAMRIA 2016 survey)"
+    },
+    {
+      "question": "What percentage of Earth's surface is covered by water?",
+      "answer": 71,
+      "domain": "science",
+      "source": "USGS"
+    },
+    {
+      "question": "How many words are in the King James Bible (approximate)?",
+      "answer": 783137,
+      "domain": "history",
+      "source": "Biblical scholarship"
+    },
+    {
+      "question": "What is the average depth of the Atlantic Ocean in meters?",
+      "answer": 3332,
+      "domain": "geography",
+      "source": "NOAA"
+    },
+    {
+      "question": "How many commercial airports are there in the United States (as of 2023)?",
+      "answer": 5080,
+      "domain": "business",
+      "source": "FAA"
+    },
+    {
+      "question": "What year was the first successful heart transplant performed?",
+      "answer": 1967,
+      "domain": "science",
+      "source": "Christiaan Barnard / medical history"
+    },
+    {
+      "question": "What is the circumference of Earth at the equator in kilometers?",
+      "answer": 40075,
+      "domain": "geography",
+      "source": "NASA"
+    },
+    {
+      "question": "How many daily active users did Facebook have in Q4 2019 (in billions)?",
+      "answer": 1.66,
+      "domain": "technology",
+      "source": "Meta Q4 2019 earnings report"
+    },
+    {
+      "question": "What is the melting point of gold in degrees Celsius?",
+      "answer": 1064,
+      "domain": "science",
+      "source": "CRC Handbook of Chemistry and Physics"
+    },
+    {
+      "question": "How many episodes were in the original run of the TV show Seinfeld?",
+      "answer": 180,
+      "domain": "history",
+      "source": "NBC production records"
+    },
+    {
+      "question": "What was the global revenue of the video game industry in billions of US dollars in 2022?",
+      "answer": 184,
+      "domain": "business",
+      "source": "Newzoo Global Games Market Report 2022"
+    }
+  ]
+}

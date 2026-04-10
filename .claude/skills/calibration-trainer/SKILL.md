@@ -51,8 +51,8 @@ Check for the `.measure/` directory and required files. Create anything missing:
    }
    ```
 4. If `.measure/question_bank/` does not exist, create it and copy question files from
-   `skills/calibration-trainer/assets/interval_questions.json` and
-   `skills/calibration-trainer/assets/binary_questions.json` into
+   `.claude/skills/calibration-trainer/assets/interval_questions.json` and
+   `.claude/skills/calibration-trainer/assets/binary_questions.json` into
    `.measure/question_bank/`. When copying, add `"asked": false` to each question object.
 
 ### Step 2: Mode Selection
@@ -144,7 +144,7 @@ Construct a JSON payload with the user's responses:
 Run the scoring script:
 
 ```bash
-echo '<json_payload>' | uv run python skills/calibration-trainer/scripts/score_calibration.py
+echo '<json_payload>' | uv run python .claude/skills/calibration-trainer/scripts/score_calibration.py
 ```
 
 Parse the JSON output.

@@ -25,19 +25,19 @@ uv sync
 Start with calibration training to establish your estimation baseline:
 
 ```
-/skill calibration-trainer
+/calibration-trainer
 ```
 
 Then begin a measurement project:
 
 ```
-/skill measurement-definition
+/measurement-definition
 ```
 
 Or use the guided workflow:
 
 ```
-/skill measure
+/measure
 ```
 
 ## Available Skills

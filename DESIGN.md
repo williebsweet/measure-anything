@@ -22,55 +22,59 @@ measure-anything/
 ├── LICENSE
 ├── pyproject.toml                         # Single dependency manifest (uv)
 ├── .gitignore                             # Includes .measure/
-├── skills/
-│   ├── measure/                           # Meta-orchestrator
-│   │   ├── SKILL.md
-│   │   └── references/
-│   │       └── workflow-states.md
-│   ├── calibration-trainer/
-│   │   ├── SKILL.md
-│   │   ├── scripts/
-│   │   │   └── score_calibration.py
-│   │   ├── references/
-│   │   │   └── scoring-methodology.md
-│   │   └── assets/
-│   │       ├── interval_questions.json
-│   │       └── binary_questions.json
-│   ├── measurement-definition/
-│   │   ├── SKILL.md
-│   │   └── references/
-│   │       └── clarification-chain.md
-│   ├── decomposition/
-│   │   ├── SKILL.md
-│   │   └── references/
-│   │       └── decomposition-patterns.md
-│   ├── prior-estimation/
-│   │   ├── SKILL.md
-│   │   └── references/
-│   │       └── estimation-heuristics.md
-│   ├── value-of-information/
-│   │   ├── SKILL.md
-│   │   ├── scripts/
-│   │   │   └── compute_evpi.py
-│   │   └── references/
-│   │       └── voi-theory.md
-│   ├── measurement-design/
-│   │   ├── SKILL.md
-│   │   └── references/
-│   │       ├── sampling-methods.md
-│   │       └── rule-of-five.md
-│   ├── monte-carlo-sim/
-│   │   ├── SKILL.md
-│   │   ├── scripts/
-│   │   │   └── run_simulation.py
-│   │   └── references/
-│   │       └── distribution-fitting.md
-│   └── bayesian-update/
-│       ├── SKILL.md
-│       ├── scripts/
-│       │   └── update_posteriors.py
-│       └── references/
-│           └── conjugate-priors.md
+├── .claude/
+│   └── skills/                            # Agent skills (auto-discovered by Claude Code)
+│       ├── _lib/                          # Shared Python utilities (not a skill)
+│       │   ├── __init__.py
+│       │   └── script_runner.py
+│       ├── measure/                       # Meta-orchestrator
+│       │   ├── SKILL.md
+│       │   └── references/
+│       │       └── workflow-states.md
+│       ├── calibration-trainer/
+│       │   ├── SKILL.md
+│       │   ├── scripts/
+│       │   │   └── score_calibration.py
+│       │   ├── references/
+│       │   │   └── scoring-methodology.md
+│       │   └── assets/
+│       │       ├── interval_questions.json
+│       │       └── binary_questions.json
+│       ├── measurement-definition/
+│       │   ├── SKILL.md
+│       │   └── references/
+│       │       └── clarification-chain.md
+│       ├── decomposition/
+│       │   ├── SKILL.md
+│       │   └── references/
+│       │       └── decomposition-patterns.md
+│       ├── prior-estimation/
+│       │   ├── SKILL.md
+│       │   └── references/
+│       │       └── estimation-heuristics.md
+│       ├── value-of-information/
+│       │   ├── SKILL.md
+│       │   ├── scripts/
+│       │   │   └── compute_evpi.py
+│       │   └── references/
+│       │       └── voi-theory.md
+│       ├── measurement-design/
+│       │   ├── SKILL.md
+│       │   └── references/
+│       │       ├── sampling-methods.md
+│       │       └── rule-of-five.md
+│       ├── monte-carlo-sim/
+│       │   ├── SKILL.md
+│       │   ├── scripts/
+│       │   │   └── run_simulation.py
+│       │   └── references/
+│       │       └── distribution-fitting.md
+│       └── bayesian-update/
+│           ├── SKILL.md
+│           ├── scripts/
+│           │   └── update_posteriors.py
+│           └── references/
+│               └── conjugate-priors.md
 └── tests/
     └── scenarios/
         ├── remote-work-policy/
@@ -86,6 +90,10 @@ measure-anything/
             ├── scenario.md
             └── expected_outputs/
 ```
+
+> **Note:** Skills live under `.claude/skills/` so Claude Code auto-discovers them
+> as slash commands. The `_lib/` directory uses a leading underscore to signal it
+> is shared code, not a skill.
 
 ### Runtime local storage (gitignored)
 

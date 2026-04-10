@@ -106,10 +106,16 @@ If the user has calibration history showing overconfidence (hit rate < 80%), add
 
 ### Step 5: Present Questions
 
-Present questions **one at a time**. Do NOT reveal the correct answer after each
-question — wait until all questions are answered to avoid anchoring effects.
+**IMPORTANT: Present exactly ONE question per message, then STOP and wait for the
+user's response before presenting the next question.** Do not list multiple questions.
+Do not batch questions. One question, one message, wait for the answer.
 
-**Interval format:**
+Do NOT reveal the correct answer after each question — wait until all questions
+are answered to avoid anchoring effects.
+
+For each question, send a single message in this format:
+
+**Interval:**
 
 > **Question N of M:** What is [question]?
 >
@@ -117,13 +123,14 @@ question — wait until all questions are answered to avoid anchoring effects.
 > - **Low** (5th percentile — 95% chance the true answer is above this):
 > - **High** (95th percentile — 95% chance the true answer is below this):
 
-**Binary format:**
+**Binary:**
 
 > **Question N of M:** True or false: [statement]
 >
 > What is your probability (0-100%) that this statement is **true**?
 
-Collect all answers before proceeding.
+Then stop and wait for the user to respond. After they answer, present the next
+question. Repeat until all questions are answered.
 
 ### Step 6: Score
 

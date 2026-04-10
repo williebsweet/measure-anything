@@ -54,6 +54,16 @@ Or use the guided workflow:
 | `bayesian-update` | Planned | Update estimates after collecting new data |
 | `measure` | Planned | Guided workflow orchestrating all skills |
 
+## Attribution
+
+The methodology implemented in this library is based on Douglas W. Hubbard's
+*How to Measure Anything: Finding the Value of "Intangibles" in Business*
+(3rd Edition, Wiley, 2014). Calibration training questions in the question bank
+include items adapted from supplementary materials provided with the book.
+
+This project is an independent implementation and is not affiliated with or
+endorsed by Douglas Hubbard or Hubbard Decision Research.
+
 ## Design
 
 See [DESIGN.md](DESIGN.md) for the full specification.
